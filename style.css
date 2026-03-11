@@ -1,0 +1,165 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#f5f5f5;
+}
+
+/* LOGIN */
+
+.container{
+width:100%;
+max-width:400px;
+padding:20px;
+}
+
+.login-box{
+background:white;
+padding:40px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.logo{
+text-align:center;
+margin-bottom:30px;
+}
+
+.logo img{
+width:250px;
+height:80px;
+border-radius:8px;
+}
+
+.input-group{
+margin-bottom:20px;
+display:flex;
+flex-direction:column;
+}
+
+.input-group label{
+margin-bottom:5px;
+font-weight:bold;
+}
+
+.input-group input{
+padding:12px;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+.btn-login{
+width:100%;
+padding:12px;
+border:none;
+border-radius:8px;
+background-color:#17022f;
+color:white;
+font-size:12px;
+cursor:pointer;
+}
+
+.links{
+display:flex;
+justify-content:space-between;
+margin-top:15px;
+}
+
+.links a{
+text-decoration:none;
+font-size:14px;
+color:#2575fc;
+}
+
+/* CHAT */
+
+.chat-container{
+width:350px;
+background:white;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+overflow:hidden;
+}
+
+.header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#08d958;
+color:white;
+padding:15px;
+}
+
+.profile-icon{
+width:50px;
+height:50px;
+border-radius:50%;
+object-fit:cover;
+}
+
+.search-box{
+padding:10px;
+border-bottom:1px solid #b30f32fa;
+}
+
+.search-box input{
+width:100%;
+padding:8px;
+border-radius:50px;
+border:7px solid #08d958;
+}
+
+.chat-list{
+max-height:400px;
+overflow-y:auto;
+}
+
+.chat-item{
+display:flex;
+align-items:center;
+padding:10px;
+border-bottom:1px solid #eee;
+}
+
+.chat-item:hover{
+background:#f2f2f2;
+cursor:pointer;
+}
+
+.chat-img{
+width:45px;
+height:45px;
+border-radius:50%;
+object-fit:cover;
+margin-right:10px;
+}
+
+.chat-info{
+flex:1;
+}
+
+.chat-info h4{
+font-size:16px;
+}
+
+.chat-info p{
+font-size:13px;
+color:rgb(26,167,4);
+}
+
+.time{
+font-size:12px;
+color:gray;
+}
+
+.hidden{
+display:none;
+}
